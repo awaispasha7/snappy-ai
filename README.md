@@ -78,3 +78,7 @@ that.
   database lock.
 - These files check no sign-in, limit or payment. Do that before any work starts.
 - Text that must be checked before anyone sees it should not be streamed.
+
+## Licence
+
+MIT. See [LICENSE](LICENSE).

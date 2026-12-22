@@ -2,6 +2,7 @@
   "name": "snappy-ai",
   "version": "0.1.0",
   "private": true,
+  "license": "MIT",
   "description": "Small, dependency-free TypeScript helpers that cut the wait in AI chat and voice features.",
   "type": "module",
   "engines": { "node": ">=22.18" },
